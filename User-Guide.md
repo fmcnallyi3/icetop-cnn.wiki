@@ -59,4 +59,4 @@ Host submit
 ```
 
 ### Linux
-If this is your first time using Linux, it is a good idea to check out some of the [most popular Linux commands]()
+If this is your first time using Linux, it is a good idea to check out some of the [most popular Linux commands](https://www.geeksforgeeks.org/basic-linux-commands/)
