@@ -1,5 +1,4 @@
-## User Guide
-### How to Use the Project
+## How to Use the Project
 Your entry point is going to be **submit.py**. This program is meant to be called from the command line.\
 To learn more about this program, you may print its help page by running it with the **-h** flag.
 ```bash
@@ -19,7 +18,7 @@ As new functionality is added to the project, the scripts will need to be update
 For first-time users, it is encouraged to spend some time experimenting with existing functionality.
 
 
-### Configuring SSH
+## Configuring SSH
 <p align="center">
   :warning:<b>WARNING</b>:warning:<br>
   Cobalt has 8 nodes to choose from, 1-8. It is VERY important that you choose one of the latter four nodes, 5-8.<br>
@@ -58,5 +57,5 @@ Host submit
   ProxyJump jdoe@pub.icecube.wisc.edu
 ```
 
-### Linux
+## Linux
 If this is your first time using Linux, it is a good idea to check out some of the [most popular Linux commands](https://www.geeksforgeeks.org/basic-linux-commands/)
