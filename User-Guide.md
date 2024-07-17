@@ -27,9 +27,7 @@ For first-time users, it is encouraged to spend some time experimenting with exi
   <a target="_blank" rel="noopener noreferrer" href="https://www.tensorflow.org/versions/r2.14/api_docs">TensorFlow</a>.
 </p>
 
-New users are recommended to take the time to first configure their .ssh.\
-It is also highly recommended to set up an authentication key. This avoids the need to enter your password each time you log in.
-If you are unfamiliar with how to do that, [here](https://www.ssh.com/academy/ssh/keygen) is a link to help get you started.
+New users are recommended to take the time to first configure their .ssh. It is also highly recommended to set up an authentication key. This avoids the need to enter your password each time you log in. If you are unfamiliar with how to do that, [here](https://www.ssh.com/academy/ssh/keygen) is a link to help get you started.
 
 Below is an example configuration file, complete with entries for an authentication key.
 
