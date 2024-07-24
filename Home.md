@@ -1,1 +1,1 @@
-Welcome to the icetop-cnn wiki!
+Welcome to the IceTop-CNN wiki!
