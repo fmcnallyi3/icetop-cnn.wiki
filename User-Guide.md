@@ -5,11 +5,20 @@ ssh submit
 ```
 If you have [configured your SSH](#configuring-ssh) as given by this guide, you may access a submitter node directly from your home terminal with the same command.
 
-Your entry point to this program is going to be **submit.py**. This program is meant to be called from the command line.\
-To learn more about this program, you may print its help page by running it with the **-h** flag.
+Your entry point to this program is going to be [submit.py](#submitpy). This program is meant to be called from the command line.\
+
+## Project Infrastructure
+For users that have never worked on a moderately sized project before, having interactions between multiple files can be overwhelming at first. This section of the guide will describe each component.
+
+### submit.py
+This is the entry point for the entire project. This script is responsible for creating the submission file and all necessary directories to run the training script on the computing cluster.
+There are several command-line arguments that either can or must be supplied. For a complete list and more information, run the script with the help flag, as shown below:
 ```bash
 ./submit.py -h
 ```
+
+### trainer.py
+Invoked by [submit.py](#submitpy). The trainer script is responsible for preparing the training/assessment datasets, creating/loading a model, training the model, and assessing it on the entire assessment dataset. Additionally, the training script will call upon [loss_grapher.py](#loss_grapherpy) to generate graphs for loss during training.
 <table align="center">
   <tr><td>
     <p align="center">
@@ -20,14 +29,23 @@ To learn more about this program, you may print its help page by running it with
   </td></tr>
 </table>
 
+### config.py
+Used by [trainer.py](#trainerpy). Contains all of the different training options that may change between models. Feel free to edit the options and experiment with the different outcomes.
 
-## Project Infrastructure
-The model architecture that gets used is stored in **model.py**, and the configuration options for a model are stored in **config.py**.\
-You are free to edit these files to test different model architectures and configurations.
+### model.py
+Used by [trainer.py](#trainerpy). Contains a single function, *get_compiled_model()*, whose only responsibility is to return a TensorFlow model that has been compiled. You are free to edit this file to experiment with different model architectures.
 
-Both **submit.py** and **trainer.py** offer the full range of features available with this project without any necessary modifications.\
-As new functionality is added to the project, the scripts will need to be updated.\
-For first-time users, it is encouraged to spend some time experimenting with existing functionality.
+### utils.py
+Used by [trainer.py](#trainerpy) and all [assessment notebooks](#assessment-notebooks). Contains many functions that are useful across different parts of the project. It is *not* recommended to edit this file unless you know what you are doing.
+
+### loss_grapher.py
+Used by [trainer.py](#trainerpy). Creates graphs of loss over epochs for all trained models. Can be called as a standalone script with the following command:
+```bash
+./loss_grapher.py [MODEL_NAME ...]
+```
+
+
+## Assessment Notebooks
 
 
 ## Configuring SSH
