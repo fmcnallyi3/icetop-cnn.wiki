@@ -23,3 +23,6 @@ Here is a link to the official [IceCube Wiki](https://wiki.icecube.wisc.edu/inde
 If you are completely unfamiliar with JupyterHub, there is a [guide from IceCube](https://wiki.icecube.wisc.edu/index.php/Jupyterhub) available. Otherwise, you may [access JupyterHub](https://jupyterhub.icecube.wisc.edu/hub/) and get started.
 
 Be sure to select the kernel labeled **IceTop-CNN**. This will provide you with your TensorFlow environment.
+
+## Linux
+If this is your first time using Linux, it is a good idea to check out some of the [most popular Linux commands](https://www.geeksforgeeks.org/basic-linux-commands/).
