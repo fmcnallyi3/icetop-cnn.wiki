@@ -15,11 +15,11 @@ Your entry point to this program is going to be [submit.py](#submitpy). This pro
 The first model that new users are recommended to train is a baseline model. This model is meant to serve as a reference for all future models.\
 **From the submitter with your tensorflow environment activated**, you may run an energy baseline with the following command:
 ```bash
-./submit.py -c phof -e 50 -m baseline -n baseline -p energy
+./submit.py -c phof -e 50 -m baseline -n energy_baseline -p energy
 ```
 and a composition baseline with the following command:
 ```bash
-./submit.py -c phof -e 50 -m baseline -n baseline -p comp
+./submit.py -c phof -e 50 -m baseline -n comp_baseline -p comp
 ```
 
 You may check on the progress of your jobs with the following command:
