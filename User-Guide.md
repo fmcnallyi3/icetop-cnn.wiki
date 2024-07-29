@@ -32,7 +32,7 @@ Once your jobs have completed training, you may open the appropriate assessment 
 
 
 ## Project Infrastructure
-For users that have never worked on a moderately sized project before, having interactions between multiple files can be overwhelming at first. This section of the guide will describe each component.
+For users that have never worked on a moderately-sized project before, having interactions between multiple files can be overwhelming at first. This section of the guide will describe each component.
 
 ### architectures
 This folder is designed to hold various model architecture files. All architecture files follow the same format:
