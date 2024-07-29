@@ -12,12 +12,13 @@ icetop-cnn
 
 Your entry point to this program is going to be [submit.py](#submitpy). This program is meant to be called from the command line.
 
-The first model that new users are recommended to train is a baseline model. This model is meant to serve as a reference for all future models.\
-**From the submitter with your tensorflow environment activated**, you may run an energy baseline with the following command:
+The first model that new users are recommended to train is a baseline model. This model will serve as a point of comparison when assessing all future models.
+
+**From the submitter with your tensorflow environment activated**, you may train a baseline energy reconstruction with the following command:
 ```bash
 ./submit.py -c phof -e 50 -m baseline -n energy_baseline -p energy
 ```
-and a composition baseline with the following command:
+and a baseline composition reconstruction with the following command:
 ```bash
 ./submit.py -c phof -e 50 -m baseline -n comp_baseline -p comp
 ```
