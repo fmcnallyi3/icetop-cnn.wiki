@@ -26,3 +26,6 @@ Be sure to select the kernel labeled **IceTop-CNN**. This will provide you with 
 
 ## Linux
 If this is your first time using Linux, it is a good idea to check out some of the [most popular Linux commands](https://www.geeksforgeeks.org/basic-linux-commands/).
+
+## DeepIceLearning
+The goals of this project largely align with ours; it's an effort to make the training and use of DNNs in IceCube as simple as possible. Use as a reference as we think about expanding our own work: https://github.com/tglauch/DeepIceLearning
