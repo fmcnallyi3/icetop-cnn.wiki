@@ -18,9 +18,13 @@ The first model that new users are recommended to train is a baseline model. Thi
 ```bash
 ./submit.py -c phof -e 50 -m baseline -n energy_baseline -p energy
 ```
-and a baseline composition reconstruction with the following command:
+a baseline composition reconstruction with the following command:
 ```bash
 ./submit.py -c phof -e 50 -m baseline -n comp_baseline -p comp
+```
+and a baseline direction reconstruction model with the following command:
+```bash
+./submit.py -c phof -e 50 -m baseline -n dir_baseline -p x_dir y_dir z_dir
 ```
 
 You may check on the progress of your jobs with the following command:
@@ -87,6 +91,7 @@ To assess your models, look for the variable **MODEL_NAMES_AND_NUCLEI**. Each ke
 We currently have the following assessment notebooks:
 - energy.ipynb
 - composition.ipynb
+- direction.ipynb
 
 
 ## Configuring SSH
