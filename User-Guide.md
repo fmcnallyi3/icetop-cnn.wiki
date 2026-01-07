@@ -117,18 +117,23 @@ Below is an example configuration file, complete with entries for an authenticat
 Host pub
   HostName pub.icecube.wisc.edu
   User jdoe
-  IdentityFile ~/.ssh/id_rsa
+#  IdentityFile ~/.ssh/id_rsa
 
 # COBALT
-Host cobalt
-  HostName cobalt06.icecube.wisc.edu
-  User jdoe
-  IdentityFile ~/.ssh/id_rsa
-  ProxyJump jdoe@pub.icecube.wisc.edu
+#Host cobalt
+# HostName cobalt06.icecube.wisc.edu
+# User jdoe
+# IdentityFile ~/.ssh/id_rsa
+# ProxyJump jdoe@pub.icecube.wisc.edu
+
+# COBALT
+Host cobalt*
+ User jdoe
+ ProxyCommand ssh pub nc %h %p
 
 # SUBMITTER
 Host submit
-  HostName submitter.icecube.wisc.edu
+  HostName npx-submitter
   User jdoe
   IdentityFile ~/.ssh/id_rsa
   ProxyJump jdoe@pub.icecube.wisc.edu
