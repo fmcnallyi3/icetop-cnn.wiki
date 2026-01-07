@@ -117,24 +117,17 @@ Below is an example configuration file, complete with entries for an authenticat
 Host pub
   HostName pub.icecube.wisc.edu
   User jdoe
-#  IdentityFile ~/.ssh/id_rsa
 
 # COBALT
-#Host cobalt
-# HostName cobalt06.icecube.wisc.edu
-# User jdoe
-# IdentityFile ~/.ssh/id_rsa
-# ProxyJump jdoe@pub.icecube.wisc.edu
-
-# COBALT
+# Note: this syntax will allow you to let IceCube decide which machine 
+# you log in to ("ssh cobalt") or choose a specific one (e.g., "ssh cobalt-11")
 Host cobalt*
- User jdoe
- ProxyCommand ssh pub nc %h %p
+  User jdoe
+  ProxyCommand ssh pub nc %h %p
 
 # SUBMITTER
-Host submit
+Host submit*
   HostName npx-submitter
   User jdoe
-  IdentityFile ~/.ssh/id_rsa
-  ProxyJump jdoe@pub.icecube.wisc.edu
+  ProxyCommand ssh pub nc %h %p
 ```
