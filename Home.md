@@ -1,4 +1,4 @@
-Welcome to the IceTop-CNN Wiki test!
+Welcome to the IceTop-CNN Wiki!
 ---
 Feel free to check out the following sections:
 
