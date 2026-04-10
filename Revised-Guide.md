@@ -6,6 +6,4 @@ Feel free to check out the following sections:
 
 ### - [Projects](https://github.com/fmcnallyi3/icetop-cnn/wiki/Future-Projects)
 
-### - [Documentation](https://github.com/fmcnallyi3/icetop-cnn/wiki/User-Guide)
-
-### - [External Resources](https://github.com/fmcnallyi3/icetop-cnn/wiki/User-Guide)
+### - [Documentation and Resources](https://github.com/fmcnallyi3/icetop-cnn/wiki/Documentation-and-Resources)
