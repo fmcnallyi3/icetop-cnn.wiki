@@ -1,3 +1,5 @@
+## Install
+this guide is not written yet, though there is a project in the works for a better install guide on the main page so it will be here shortly.
 ## How to Use the Project
 This project is designed to use IceCube computing resources for training models. To gain access to the computing cluster, you must be sure that you are on a *submitter* node. To access a submitter node from a *cobalt* node, you may use the following command:
 ```bash
